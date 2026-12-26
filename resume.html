@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Patrick Kelly Young — AI &amp; Systems Engineer Resume</title>
+  <style>
+    @page { size: Letter; margin: 0.38in 0.46in; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+      color: #0f172a;
+      font-size: 9pt;
+      line-height: 1.32;
+      background: #ffffff;
+    }
+    header {
+      border-bottom: 2px solid #1e293b;
+      padding-bottom: 8px;
+      margin-bottom: 11px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 20pt;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #0f172a;
+      line-height: 1.1;
+    }
+    .role {
+      margin-top: 3px;
+      font-size: 10.5pt;
+      font-weight: 600;
+      color: #4f46e5;
+    }
+    .contact {
+      text-align: right;
+      font-size: 8.8pt;
+      color: #334155;
+      line-height: 1.45;
+    }
+    .contact a {
+      color: #1e40af;
+      text-decoration: none;
+    }
+    h2 {
+      margin: 11px 0 5px;
+      font-size: 10pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #1e293b;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 2px;
+    }
+    .summary {
+      margin: 0;
+      color: #1e293b;
+    }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 125px 1fr;
+      row-gap: 3px;
+      column-gap: 8px;
+      font-size: 9.1pt;
+    }
+    .skill-label {
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .project {
+      margin-bottom: 8px;
+    }
+    .project:last-child { margin-bottom: 0; }
+    .proj-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .proj-title {
+      font-weight: 700;
+      font-size: 9.8pt;
+      color: #0f172a;
+    }
+    .proj-meta {
+      font-size: 8.5pt;
+      color: #475569;
+      font-weight: 600;
+    }
+    .proj-meta a {
+      color: #4f46e5;
+      text-decoration: none;
+    }
+    ul {
+      margin: 2px 0 0;
+      padding-left: 16px;
+    }
+    li {
+      margin-bottom: 2px;
+      color: #1e293b;
+    }
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-top: 6px;
+    }
+    .hl-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 6px 8px;
+      text-align: center;
+    }
+    .hl-num {
+      font-size: 12pt;
+      font-weight: 800;
+      color: #4f46e5;
+    }
+    .hl-lbl {
+      font-size: 7.8pt;
+      color: #475569;
+      line-height: 1.25;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Patrick Kelly Young</h1>
+      <div class="role">AI &amp; Systems Engineer · Multi-Agent Architectures &amp; Local LLM Infrastructure</div>
+    </div>
+    <div class="contact">
+      patrick.kelly.young@gmail.com<br/>
+      Portfolio: <a href="https://patrickkellyyoung-ai.github.io/">patrickkellyyoung-ai.github.io</a><br/>
+      GitHub: <a href="https://github.com/patrickkellyyoung-ai">github.com/patrickkellyyoung-ai</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Engineering Summary</h2>
+    <p class="summary">
+      AI &amp; Systems Engineer specializing in local-first multi-agent orchestration, Model Context Protocol (MCP) infrastructure,
+      self-hosted GGUF/CUDA inference engines, deterministic LLM evaluation harnesses, and zero-backend browser-native AI software.
+      Proven track record shipping end-to-end systems that pass strict automated conformance and verification suites.
+    </p>
+    <div class="highlights">
+      <div class="hl-box"><div class="hl-num">34 / 34</div><div class="hl-lbl">Browser-Native Office Modules Shipped</div></div>
+      <div class="hl-box"><div class="hl-num">21 / 21</div><div class="hl-lbl">Open Agentic Web Stage-1 Checks PASS</div></div>
+      <div class="hl-box"><div class="hl-num">22+</div><div class="hl-lbl">Autonomous Agent Studio Tools Built</div></div>
+      <div class="hl-box"><div class="hl-num">0.961</div><div class="hl-lbl">Peak PLE-400k Verification Score</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-label">AI &amp; Multi-Agent</div>
+      <div>Open Agentic Web (MVP Profile 0.3), Neuro SAN, Model Context Protocol (MCP), Tool Calling, Semantic Vector Memory, Multi-Pass LLM Evaluation &amp; Context Compaction</div>
+      <div class="skill-label">Inference &amp; ML</div>
+      <div>llama.cpp, GGUF / Safetensors Quantization, PyTorch, CUDA GPU Job Orchestration, OpenAI / Gemini / Otari APIs</div>
+      <div class="skill-label">Languages &amp; Web</div>
+      <div>Python, JavaScript (ES Modules), HTML5 / CSS3, SQL / SQLite WASM, OOXML (DOCX/XLSX/PPTX), PDF Generation, PowerShell / Bash</div>
+      <div class="skill-label">Verification &amp; Ops</div>
+      <div>Playwright, Pytest, Automated Conformance Testing, Git / GitHub Actions, GitHub Pages, FFmpeg, WSL2 / Linux</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Flagship Engineering Projects</h2>
+
+    <div class="project">
+      <div class="proj-head">
+        <span class="proj-title">Whisper Office Suite — Open Agentic Web Edition</span>
+        <span class="proj-meta"><a href="https://patrickkellyyoung-ai.github.io/whisper-office-agentic/">Live Demo</a> · <a href="https://github.com/patrickkellyyoung-ai/whisper-office-agentic">GitHub</a> · JavaScript, Neuro SAN, SQLite WASM, OOXML</span>
+      </div>
+      <ul>
+        <li>Engineered a 100% browser-native, 34-module productivity suite (Docs with visual rulers &amp; 36 bundled fonts, multi-sheet Spreadsheets with a 36 KB formula engine &amp; charts, Slides, Base SQLite WASM, and PDF Pro) with zero backend lock-in.</li>
+        <li>Built zero-dependency client-side binary writers for <code>.docx</code>, formula-preserving <code>.xlsx</code>, <code>.pptx</code>, and <code>.pdf</code>, gated behind explicit human confirmation dialogs and wired to a 4-agent Neuro SAN network (<code>office_concierge</code>, <code>doc_writer</code>, <code>sheet_analyst</code>, <code>slide_designer</code>).</li>
+        <li>Passed <strong>21/21</strong> official Open Agentic Web Stage-1 conformance checks on live HTTPS, including cross-origin peer composition with consent cards (<em>Pricing Beacon</em> &amp; <em>Deadline Desk</em>) and published to the official directory (PR #412).</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="proj-head">
+        <span class="proj-title">Whisper ATLAS — Local Multi-Model Inference Engine</span>
+        <span class="proj-meta"><a href="https://github.com/patrickkellyyoung-ai/whisper-atlas">GitHub</a> · Python, llama.cpp, CUDA, GGUF, OpenAI API</span>
+      </div>
+      <ul>
+        <li>Architected a unified local LLM inference server supporting GGUF and Safetensors models with dynamic preloading, GPU offloading, and an OpenAI-compatible HTTP API shared concurrently by downstream agent swarms.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="proj-head">
+        <span class="proj-title">Whisper APEX &amp; Swarm Agora MCP — Autonomous Agent Studio &amp; Audit Ledger</span>
+        <span class="proj-meta"><a href="https://github.com/patrickkellyyoung-ai/whisper-apex">APEX</a> · <a href="https://github.com/patrickkellyyoung-ai/swarm-agora-mcp">Swarm Agora MCP</a> · Python, MCP, Tool Calling</span>
+      </div>
+      <ul>
+        <li>Built an autonomous 22-tool agent studio (<strong>APEX</strong>) with structured tool dispatch, deterministic safety guards, and live telemetry across local and cloud LLM backends.</li>
+        <li>Designed <strong>Swarm Agora MCP</strong>, a Model Context Protocol coordination bus enforcing wave-based work tickets, automated verification checks, and verifiable completion receipts for multi-agent engineering workflows.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="proj-head">
+        <span class="proj-title">AMRAS — AI Model Research Agent &amp; CUDA Training Workstation</span>
+        <span class="proj-meta">Local Production Build · PyTorch, CUDA, SQLite WAL, Vector Memory, pywebview</span>
+      </div>
+      <ul>
+        <li>Built an autonomous model-research workstation on APEX + ATLAS featuring live arXiv and local lab scanning, 512-dimensional dense vector memory in SQLite WAL, and a non-blocking CUDA GPU <code>TrainingJobManager</code> for long-running PyTorch experiments.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="proj-head">
+        <span class="proj-title">PLE-400k Evaluation Harness &amp; Whisper Lang</span>
+        <span class="proj-meta"><a href="https://github.com/patrickkellyyoung-ai/whisper-lang">Whisper Lang</a> · Python, Pytest, LLM Evaluation, WSL2</span>
+      </div>
+      <ul>
+        <li>Developed a 29-test verified multi-pass document and engineering verification harness for Google/Kaggle's $400k PLE benchmark, achieving <strong>0.961</strong> on complex engineering sheet revision tasks via deterministic context compaction.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Availability &amp; Engagement</h2>
+    <p class="summary">
+      Available immediately for freelance AI engineering contracts, multi-agent / MCP architecture builds, local LLM deployments,
+      and full-time AI / Systems Engineering roles. References, live architecture walkthroughs, and private repo demos available on request.
+    </p>
+  </section>
+</body>
+</html>
