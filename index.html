@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Patrick Kelly Young — AI &amp; Systems Engineer</title>
+  <meta name="description" content="AI &amp; Systems Engineer building multi-agent architectures, local LLM inference engines, MCP tooling, and browser-native AI applications." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <a href="#top" class="brand">
+        <span class="brand-mark">PK</span>
+        <span class="brand-text">Patrick Kelly Young</span>
+      </a>
+      <div class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#stack">Tech Stack</a>
+        <a href="#contact" class="btn-nav">Hire / Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="status-pill">
+        <span class="dot"></span>
+        Available for Freelance, Contract &amp; AI Engineering Roles
+      </div>
+      <h1>AI &amp; Systems Engineer building <span class="gradient-text">local-first multi-agent systems</span> that ship.</h1>
+      <p class="hero-sub">
+        I design and build production multi-agent orchestration frameworks, local GGUF/CUDA inference engines,
+        Model Context Protocol (MCP) infrastructure, and zero-backend browser-native AI applications.
+      </p>
+      <div class="hero-actions">
+        <a href="https://patrickkellyyoung-ai.github.io/whisper-office-agentic/" target="_blank" rel="noopener" class="btn-primary">
+          Launch Live Agentic Demo ↗
+        </a>
+        <a href="#projects" class="btn-secondary">Explore Flagship Builds</a>
+        <a href="https://github.com/patrickkellyyoung-ai" target="_blank" rel="noopener" class="btn-ghost">
+          GitHub Profile ↗
+        </a>
+      </div>
+
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <div class="metric-val">34 / 34</div>
+          <div class="metric-lbl">Browser-Native Office Modules Shipped</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">21 / 21</div>
+          <div class="metric-lbl">Open Agentic Web Stage-1 Checks Passed</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">22+</div>
+          <div class="metric-lbl">Autonomous Agent Studio Tools Built</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">100%</div>
+          <div class="metric-lbl">Local-First &amp; Verifiable Architecture</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Selected Engineering Work</span>
+          <h2>Flagship Systems &amp; Open-Source Builds</h2>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All (6)</button>
+          <button class="filter-btn" data-filter="agentic">Agentic &amp; MCP</button>
+          <button class="filter-btn" data-filter="inference">Inference &amp; Research</button>
+          <button class="filter-btn" data-filter="systems">Browser &amp; Languages</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <!-- 1. Whisper Office Suite -->
+        <article class="project-card featured" data-tags="agentic systems">
+          <div class="card-top">
+            <span class="badge-live">Live HTTPS Demo</span>
+            <span class="card-year">Open Agentic Web Challenge</span>
+          </div>
+          <h3>Whisper Office Suite (Agentic Edition)</h3>
+          <p class="card-desc">
+            A 100% browser-native productivity suite (Docs with visual rulers &amp; 36 bundled fonts, multi-sheet
+            Spreadsheets with a 36 KB formula engine &amp; charts, Slides with themes/transitions, Base SQLite WASM,
+            and PDF Pro) wired to a 4-agent Neuro SAN network under MVP Profile 0.3.
+          </p>
+          <ul class="card-bullets">
+            <li>Zero-dependency client-side binary exports: <code>.docx</code>, <code>.xlsx</code> (preserving live formulas), <code>.pptx</code>, and <code>.pdf</code>.</li>
+            <li>Explicit human confirmation gates on irreversible actions + cross-origin consent cards to <em>Pricing Beacon</em> &amp; <em>Deadline Desk</em>.</li>
+            <li>Verified <strong>21/21 PASS</strong> on the official Open Agentic Web Stage-1 conformance checker.</li>
+          </ul>
+          <div class="tech-tags">
+            <span>JavaScript</span><span>Open Agentic Web</span><span>Neuro SAN</span><span>SQLite WASM</span><span>OOXML</span>
+          </div>
+          <div class="card-links">
+            <a href="https://patrickkellyyoung-ai.github.io/whisper-office-agentic/" target="_blank" rel="noopener" class="link-primary">Live App ↗</a>
+            <a href="https://github.com/patrickkellyyoung-ai/whisper-office-agentic" target="_blank" rel="noopener" class="link-secondary">GitHub Repo ↗</a>
+          </div>
+        </article>
+
+        <!-- 2. Whisper ATLAS -->
+        <article class="project-card" data-tags="inference">
+          <div class="card-top">
+            <span class="badge-tag">Local Inference</span>
+            <span class="card-year">Open Source</span>
+          </div>
+          <h3>Whisper ATLAS — Multi-Model Inference Engine</h3>
+          <p class="card-desc">
+            Unified local inference server hosting GGUF and Safetensors models with an OpenAI-compatible API,
+            dynamic model preloading, GPU layer offloading, and shared multi-agent concurrency.
+          </p>
+          <ul class="card-bullets">
+            <li>Powers downstream agent swarms and research bots over a single shared local endpoint.</li>
+            <li>Designed for high-throughput local quantization workflows (IQ4/Q4/Q8) with zero cloud API lock-in.</li>
+          </ul>
+          <div class="tech-tags">
+            <span>Python</span><span>llama.cpp</span><span>CUDA</span><span>OpenAI API</span><span>GGUF</span>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/patrickkellyyoung-ai/whisper-atlas" target="_blank" rel="noopener" class="link-primary">GitHub Repo ↗</a>
+          </div>
+        </article>
+
+        <!-- 3. Whisper APEX -->
+        <article class="project-card" data-tags="agentic">
+          <div class="card-top">
+            <span class="badge-tag">Autonomous Studio</span>
+            <span class="card-year">Open Source</span>
+          </div>
+          <h3>Whisper APEX — Autonomous 22-Tool Agent Studio</h3>
+          <p class="card-desc">
+            Full-featured autonomous agent runtime and desktop studio equipped with 22+ structured tools for
+            code synthesis, workspace inspection, execution, and iterative verification.
+          </p>
+          <ul class="card-bullets">
+            <li>Connects seamlessly to local Whisper ATLAS endpoints or frontier cloud providers.</li>
+            <li>Structured tool dispatch with deterministic guards, live telemetry, and reproducible run logs.</li>
+          </ul>
+          <div class="tech-tags">
+            <span>Python</span><span>Tool Calling</span><span>Agent Runtime</span><span>Desktop UI</span>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/patrickkellyyoung-ai/whisper-apex" target="_blank" rel="noopener" class="link-primary">GitHub Repo ↗</a>
+          </div>
+        </article>
+
+        <!-- 4. Swarm Agora MCP -->
+        <article class="project-card" data-tags="agentic">
+          <div class="card-top">
+            <span class="badge-tag">MCP Infrastructure</span>
+            <span class="card-year">Open Source</span>
+          </div>
+          <h3>Swarm Agora MCP — Multi-Agent Ledger &amp; Audit Bus</h3>
+          <p class="card-desc">
+            Model Context Protocol (MCP) server coordinating multi-agent swarms through structured work tickets,
+            peer handoffs, verification checks, and immutable completion receipts.
+          </p>
+          <ul class="card-bullets">
+            <li>Enforces wave-based task release, ownership locking, and machine-verifiable audit trails.</li>
+            <li>Prevents silent agent drift by pairing every ticket with automated test/check gates.</li>
+          </ul>
+          <div class="tech-tags">
+            <span>MCP</span><span>Python</span><span>Multi-Agent</span><span>Audit Ledger</span>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/patrickkellyyoung-ai/swarm-agora-mcp" target="_blank" rel="noopener" class="link-primary">GitHub Repo ↗</a>
+          </div>
+        </article>
+
+        <!-- 5. AMRAS -->
+        <article class="project-card" data-tags="inference agentic">
+          <div class="card-top">
+            <span class="badge-tag">AI Research System</span>
+            <span class="card-year">Production Local Build</span>
+          </div>
+          <h3>AMRAS — AI Model Research Agent &amp; CUDA Lab</h3>
+          <p class="card-desc">
+            Autonomous AI model research workstation built on APEX + ATLAS with live arXiv scanning,
+            512-dimensional dense vector memory in SQLite WAL, and an asynchronous CUDA GPU training job manager.
+          </p>
+          <ul class="card-bullets">
+            <li>Runs multi-minute/multi-hour background PyTorch/CUDA training experiments with live status polling.</li>
+            <li>Semantic vector recall across persistent research conversations in an edgeless pywebview desktop app.</li>
+          </ul>
+          <div class="tech-tags">
+            <span>PyTorch</span><span>CUDA</span><span>SQLite WAL</span><span>Vector Memory</span><span>arXiv API</span>
+          </div>
+          <div class="card-links">
+            <a href="#contact" class="link-secondary">Request Architecture Walkthrough →</a>
+          </div>
+        </article>
+
+        <!-- 6. PLE-400k & Whisper Lang -->
+        <article class="project-card" data-tags="systems inference">
+          <div class="card-top">
+            <span class="badge-tag">Benchmarks &amp; Compilers</span>
+            <span class="card-year">Open Source</span>
+          </div>
+          <h3>PLE-400k Evaluation Harness &amp; Whisper Lang</h3>
+          <p class="card-desc">
+            High-precision multi-pass document &amp; code verification harness engineered for Google/Kaggle's
+            $400k PLE benchmark (scoring 0.961 on complex engineering sheet revisions), alongside
+            <strong>Whisper Lang</strong> and <strong>Whisper Suite</strong>.
+          </p>
+          <ul class="card-bullets">
+            <li>29-test verified Python harness with deterministic context compaction and structured citation checks.</li>
+            <li>Custom language &amp; runtime experimentation in <code>whisper-lang</code> and <code>whisper-suite</code>.</li>
+          </ul>
+          <div class="tech-tags">
+            <span>Python</span><span>Pytest</span><span>LLM Evaluation</span><span>Compilers</span><span>WSL2</span>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/patrickkellyyoung-ai/whisper-lang" target="_blank" rel="noopener" class="link-primary">Whisper Lang ↗</a>
+            <a href="https://github.com/patrickkellyyoung-ai/whisper-suite" target="_blank" rel="noopener" class="link-secondary">Whisper Suite ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES -->
+    <section id="capabilities" class="section container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">What I Deliver</span>
+          <h2>Engineering Capabilities for Teams &amp; Clients</h2>
+        </div>
+      </div>
+      <div class="cap-grid">
+        <div class="cap-card">
+          <h3>Multi-Agent Systems &amp; MCP</h3>
+          <p>End-to-end design of tool-calling agents, Neuro SAN / Open Agentic Web sites, MCP servers, confirmation gates, and verifiable execution ledgers.</p>
+        </div>
+        <div class="cap-card">
+          <h3>Private &amp; Local LLM Infrastructure</h3>
+          <p>Self-hosted GGUF / CUDA inference pipelines, OpenAI-compatible routing, quantized model tuning, and zero-data-exfiltration AI deployments.</p>
+        </div>
+        <div class="cap-card">
+          <h3>Evaluation &amp; Verification Harnesses</h3>
+          <p>Deterministic grading suites, automated conformance testing, context-budget optimization, and CI-ready reliability benchmarks for LLM workflows.</p>
+        </div>
+        <div class="cap-card">
+          <h3>Browser-Native AI Applications</h3>
+          <p>Fast, zero-backend web applications using WebAssembly (SQLite WASM), client-side OOXML/PDF generation, and bring-your-own-key (BYOK) runtimes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECH STACK -->
+    <section id="stack" class="section container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Core Tooling</span>
+          <h2>Technical Stack</h2>
+        </div>
+      </div>
+      <div class="stack-panel">
+        <div class="stack-row">
+          <span class="stack-cat">AI &amp; Agents</span>
+          <div class="stack-items">
+            <span>Open Agentic Web (MVP 0.3)</span><span>Neuro SAN</span><span>Model Context Protocol (MCP)</span>
+            <span>llama.cpp / GGUF</span><span>PyTorch &amp; CUDA</span><span>Gemini / OpenAI / Otari APIs</span>
+          </div>
+        </div>
+        <div class="stack-row">
+          <span class="stack-cat">Languages</span>
+          <div class="stack-items">
+            <span>Python</span><span>JavaScript (ES Modules)</span><span>HTML5 / CSS3</span><span>SQL (SQLite WASM)</span><span>PowerShell / Bash</span>
+          </div>
+        </div>
+        <div class="stack-row">
+          <span class="stack-cat">Systems &amp; QA</span>
+          <div class="stack-items">
+            <span>Playwright</span><span>Pytest</span><span>Git / GitHub Actions</span><span>GitHub Pages</span><span>FFmpeg</span><span>WSL2 / Linux</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container">
+      <div class="contact-card">
+        <div>
+          <span class="eyebrow">Let's Build Together</span>
+          <h2>Need an AI &amp; Systems Engineer who ships working software?</h2>
+          <p class="contact-sub">
+            Open to freelance contracts, hackathon/bounty partnerships, and full-time AI engineering roles.
+            Reach out directly with your project scope or role details.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:patrick.kelly.young@gmail.com" class="btn-primary">patrick.kelly.young@gmail.com</a>
+          <a href="https://github.com/patrickkellyyoung-ai" target="_blank" rel="noopener" class="btn-secondary">github.com/patrickkellyyoung-ai ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>© 2026 Patrick Kelly Young · Built 100% static &amp; open source on GitHub Pages.</span>
+    <a href="https://patrickkellyyoung-ai.github.io/whisper-office-agentic/" target="_blank" rel="noopener">Whisper Office Suite ↗</a>
+  </footer>
+
+  <script>
+    const buttons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.project-card');
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        cards.forEach((card) => {
+          const tags = (card.dataset.tags || '').split(' ');
+          card.hidden = filter !== 'all' && !tags.includes(filter);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
